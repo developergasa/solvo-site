@@ -1,0 +1,7 @@
+/* Served from here, so that nobody else learns who visits. Latin letters only,
+   cut down from mobile/assets/fonts. Licences (OFL) are beside the files. */
+@font-face { font-family: 'Inter'; font-weight: 400; font-display: swap; src: url(Inter-Regular.woff2) format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 500; font-display: swap; src: url(Inter-Medium.woff2) format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 600; font-display: swap; src: url(Inter-SemiBold.woff2) format('woff2'); }
+@font-face { font-family: 'Fraunces'; font-weight: 400 600; font-display: swap; src: url(Fraunces-SemiBold.woff2) format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 400 500; font-display: swap; src: url(JetBrainsMono-Regular.woff2) format('woff2'); }
