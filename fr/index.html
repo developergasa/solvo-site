@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solvo – le back-office autonome pour tous ceux qui facturent</title>
+<meta name="description" content="Solvo se connecte à votre banque, rapproche les paiements de vos factures et relance les retards. Il ne fait que lire votre compte et ne détient jamais votre argent.">
+<link rel="alternate" hreflang="en" href="https://solvo-office.ch/">
+<link rel="alternate" hreflang="de" href="https://solvo-office.ch/de/">
+<link rel="alternate" hreflang="fr" href="https://solvo-office.ch/fr/">
+<link rel="alternate" hreflang="it" href="https://solvo-office.ch/it/">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/home.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="#top"><img class="mark" src="/icon.svg" alt="" width="28" height="28">Solvo</a>
+    <div class="nav-links">
+      <a href="#how">Comment ça marche</a>
+      <a href="#agents">Les agents</a>
+      <a href="#trust">Sécurité</a>
+      <a href="#pricing">Prix</a>
+      <div class="langs"><a href="/" hreflang="en" lang="en" title="English">EN</a> <a href="/de/" hreflang="de" lang="de" title="Deutsch">DE</a> <a href="/fr/" hreflang="fr" lang="fr" title="Français" aria-current="page">FR</a> <a href="/it/" hreflang="it" lang="it" title="Italiano">IT</a></div>
+      <a class="btn btn-sm" href="mailto:info@solvo-office.ch?subject=Acc%C3%A8s%20anticip%C3%A9%20%C3%A0%20Solvo">Demander un accès anticipé</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Back-office autonome · Europe</p>
+    <h1 style="margin-top:20px">Être payé sans courir après.</h1>
+    <p class="lede">
+      Solvo se connecte à votre banque, rapproche chaque paiement reçu de la bonne facture et rédige les relances délicates que vous remettez toujours à plus tard.
+      <strong>Il travaille quand vous ne travaillez pas.</strong>
+    </p>
+    <div class="cta-row">
+      <a class="btn" href="mailto:info@solvo-office.ch?subject=Acc%C3%A8s%20anticip%C3%A9%20%C3%A0%20Solvo">Demander un accès anticipé</a>
+      <span class="fineprint">Formule gratuite. Sans carte.</span>
+    </div>
+
+    <div class="demo" aria-label="Exemple d'un rapprochement fait par l'agent">
+      <div class="demo-bar">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span style="margin-left:8px">Rapprocheur · ce matin, 06:00</span>
+      </div>
+      <div class="demo-body">
+        <div class="match">
+          <div>
+            <div class="label">Paiement reçu</div>
+            <div class="amount">€1’250.00</div>
+            <div class="meta">14 mars · ADRIATIC TOURS SHPK</div>
+            <div class="ref" style="margin-top:6px">“inv2026014 pagese”</div>
+          </div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div>
+            <div class="label">Facture</div>
+            <div class="amount">INV-2026-014 · €1’250.00</div>
+            <div class="meta">Émise le 12 févr. · échue le 26 févr. · 16 jours de retard</div>
+          </div>
+          <div class="conf">98 % rapproché</div>
+        </div>
+        <p class="rationale">
+          <b>Rapprocheur :</b> le texte du paiement contient le numéro de facture sans les séparateurs, et le montant solde exactement la facture. Appliqué automatiquement.
+        </p>
+
+        <div class="match" style="opacity:.96">
+          <div>
+            <div class="label">Paiement reçu</div>
+            <div class="amount">€800.00</div>
+            <div class="meta">13 mars · Studio Kern GmbH</div>
+            <div class="ref" style="margin-top:6px">“Rechnung 2026-016 Teilzahlung”</div>
+          </div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div>
+            <div class="label">Facture</div>
+            <div class="amount">INV-2026-016 · €2’400.00</div>
+            <div class="meta">€1’600.00 resteraient dus</div>
+          </div>
+          <div class="conf">91 % · à vous de voir</div>
+        </div>
+        <p class="rationale">
+          <b>Rapprocheur :</b> « Teilzahlung » veut dire paiement partiel, et ce client a déjà payé deux fois en plusieurs fois. Mais le montant ne correspond à aucune tranche habituelle : je préfère que vous confirmiez.
+        </p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="problem">
+  <div class="wrap">
+    <p class="eyebrow">Votre mois, en vrai</p>
+    <h2 style="margin-top:14px;max-width:20ch">Quatre heures par mois, aucune facturable.</h2>
+    <ul class="problem-list">
+      <li><span class="n">01</span> Faire défiler l'app bancaire pour savoir qui a payé.</li>
+      <li><span class="n">02</span> Comparer avec un tableur que vous vouliez remplacer depuis longtemps.</li>
+      <li><span class="n">03</span> Découvrir que deux clients ont quarante jours de retard.</li>
+      <li><span class="n">04</span> Écrire maladroitement la relance dans une autre langue.</li>
+      <li><span class="n">05</span> Classer trois cents opérations le samedi avant la fin du trimestre.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Comment ça marche</p>
+      <h2>Trois étapes, puis plus rien.</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">ÉTAPE 01</div>
+        <h3>Connectez votre banque.</h3>
+        <p>
+          En lecture seule, par les mêmes voies Open Banking agréées que votre logiciel comptable. Solvo voit vos opérations, mais ne peut pas prélever d'argent sur votre compte.
+        </p>
+      </div>
+      <div class="step">
+        <div class="num">ÉTAPE 02</div>
+        <h3>Ajoutez vos factures.</h3>
+        <p>
+          Créez vos factures dans Solvo. À la première synchronisation, il lit jusqu'à un an d'historique bancaire.
+        </p>
+      </div>
+      <div class="step">
+        <div class="num">ÉTAPE 03</div>
+        <h3>N'y pensez plus.</h3>
+        <p>
+          Cinq agents s'occupent de vos comptes. Le lundi matin, vous recevez un point et, dans la boîte de réception, seulement ce qui a vraiment besoin de vous.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="agents" class="rule-top">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">L'équipe</p>
+      <h2>Cinq agents. Une comptabilité.</h2>
+      <p>Chacun fait à heures fixes un travail que vous feriez sinon vous-même, et explique ce qu'il a fait.</p>
+    </div>
+
+    <div class="agents">
+      <article class="agent">
+        <div class="agent-head"><h3>Rapprocheur</h3><span class="cadence">trois fois par jour</span></div>
+        <p>
+          Rapproche les paiements des factures, même quand le texte indique
+          <code>inv2026015</code>, que la holding du client paie ou qu'il s'agit d'un acompte annoncé en allemand.
+        </p>
+      </article>
+      <article class="agent">
+        <div class="agent-head"><h3>Relanceur</h3><span class="cadence">les matins de semaine</span></div>
+        <p>
+          Décide qui relancer aujourd'hui, choisit le ton selon les paiements passés du client, écrit dans sa langue et joint un code QR que son app bancaire peut lire.
+        </p>
+      </article>
+      <article class="agent">
+        <div class="agent-head"><h3>Comptable</h3><span class="cadence">chaque nuit</span></div>
+        <p>
+          Classe chaque opération et attribue la TVA, y compris l'autoliquidation. En cas de doute, il le dit au lieu de deviner.
+        </p>
+      </article>
+      <article class="agent">
+        <div class="agent-head"><h3>Prévisionniste</h3><span class="cadence">le lundi matin</span></div>
+        <p>
+          Deux cents mots : où en est la trésorerie, combien de temps elle tient, la créance qui mérite votre attention et une chose à faire cette semaine.
+        </p>
+      </article>
+      <article class="agent">
+        <div class="agent-head"><h3>Demander à Solvo</h3><span class="cadence">à tout moment</span></div>
+        <p>
+          « Combien ai-je dépensé en sous-traitance au dernier trimestre ? » Chaque chiffre vient de votre comptabilité, pas d'une estimation.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="trust" class="trust">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Sécurité</p>
+      <h2>Vous décidez de tout ce qui sort.</h2>
+    </div>
+    <div class="trust-grid">
+      <div>
+        <h3>Solvo rédige. Vous validez.</h3>
+        <p>
+          Au début, Solvo ne fait que proposer. Vous activez l'automatisation agent par agent, quand vous êtes prêt : par exemple d'abord le rapprochement, et les relances plus tard.
+        </p>
+      </div>
+      <div>
+        <h3>Rien n'est une boîte noire.</h3>
+        <p>
+          Chaque rapprochement montre ses raisons et peut être annulé. Chaque relance est revérifiée avec vos opérations juste avant l'envoi, pour que personne ne soit relancé pour une facture déjà payée.
+        </p>
+      </div>
+      <div>
+        <h3>En lecture seule, par conception.</h3>
+        <p>
+          Solvo lit votre compte avec un consentement que vous donnez à votre banque et pouvez y retirer. Quand un client paie une facture depuis Solvo, il valide le paiement auprès de sa banque, via le prestataire agréé Tink. Solvo ne détient jamais l'argent.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Prix</p>
+      <h2>Moins d'une heure de votre fiduciaire.</h2>
+    </div>
+
+    <div class="plans">
+      <div class="plan">
+        <div class="name">Gratuit</div>
+        <div class="price">€0</div>
+        <ul>
+          <li>Un compte bancaire</li>
+          <li>Rapprochement, gratuit pour toujours</li>
+          <li>Comptabilité chaque nuit</li>
+          <li>Brouillons uniquement</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:info@solvo-office.ch?subject=Acc%C3%A8s%20anticip%C3%A9%20%C3%A0%20Solvo">Demander un accès anticipé</a>
+      </div>
+
+      <div class="plan featured">
+        <div class="name">Solo</div>
+        <div class="price">€29<span> /mois</span></div>
+        <ul>
+          <li>Tout ce qui est dans Gratuit</li>
+          <li>Relances, avec envoi automatique si vous voulez</li>
+          <li>Point de trésorerie le lundi</li>
+          <li>Demander à Solvo</li>
+          <li>Deux comptes bancaires</li>
+        </ul>
+        <a class="btn" href="mailto:info@solvo-office.ch?subject=Acc%C3%A8s%20anticip%C3%A9%20%C3%A0%20Solvo">Demander un accès anticipé</a>
+      </div>
+
+      <div class="plan">
+        <div class="name">Studio</div>
+        <div class="price">€79<span> /mois</span></div>
+        <ul>
+          <li>Six comptes, trois utilisateurs</li>
+          <li>Un accès pour votre fiduciaire</li>
+          <li>Export TVA et fiduciaire</li>
+          <li>Accès MCP : interrogez Claude sur vos comptes</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:info@solvo-office.ch?subject=Acc%C3%A8s%20anticip%C3%A9%20%C3%A0%20Solvo">Demander un accès anticipé</a>
+      </div>
+
+      <div class="plan">
+        <div class="name">Agence</div>
+        <div class="price">€199<span> /mois</span></div>
+        <ul>
+          <li>Quarante espaces clients</li>
+          <li>Quinze utilisateurs</li>
+          <li>REST API</li>
+        </ul>
+        <a class="btn btn-ghost" href="mailto:info@solvo-office.ch?subject=Acc%C3%A8s%20anticip%C3%A9%20%C3%A0%20Solvo">Demander un accès anticipé</a>
+      </div>
+    </div>
+
+    <p class="fineprint" style="margin-top:18px">
+      En paiement annuel, deux mois sont offerts. Prix hors TVA.
+    </p>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="narrow">
+    <div class="section-head">
+      <p class="eyebrow">Les questions qu'on nous pose vraiment</p>
+      <h2>Avant de connecter quoi que ce soit.</h2>
+    </div>
+
+    <details open>
+      <summary>Ma connexion bancaire est-elle sûre ?</summary>
+      <p>
+        Solvo lit via des prestataires Open Banking réglementés, avec un consentement que vous donnez à votre banque et pouvez y retirer à tout moment. Nous ne voyons jamais vos identifiants bancaires, et cette connexion ne permet pas de sortir de l'argent de votre compte. Les clients peuvent vous payer depuis une facture, mais seulement en validant le paiement auprès de leur banque.
+      </p>
+    </details>
+    <details>
+      <summary>Et s'il se trompe de rapprochement ?</summary>
+      <p>
+        Chaque rapprochement s'annule en un clic et montre sur quoi il repose. Solvo n'applique que ce dont il est très sûr ; le reste vous attend. Vous fixez ce seuil, ou désactivez complètement l'automatisation.
+      </p>
+    </details>
+    <details>
+      <summary>Écrira-t-il à mes clients sans demander ?</summary>
+      <p>
+        Seulement si vous l'activez. Au début, tout reste à l'état de brouillon et rien n'est envoyé.
+      </p>
+    </details>
+    <details>
+      <summary>Dois-je changer d'outil de facturation ?</summary>
+      <p>Pour l'instant, oui : vous créez vos factures dans Solvo.</p>
+    </details>
+    <details>
+      <summary>Et ma fiduciaire ?</summary>
+      <p>
+        Donnez-lui un accès. Elle récupère elle-même les données classées et ne vous demande plus de relevés.
+      </p>
+    </details>
+    <details>
+      <summary>Quels pays ?</summary>
+      <p>
+        Partout dans l'EEE où l'Open Banking existe. Si votre banque n'y est pas, dites-le-nous.
+      </p>
+    </details>
+  </div>
+</section>
+
+<section class="closing" id="start">
+  <div class="wrap">
+    <p class="eyebrow">Commencer</p>
+    <h2 style="margin-top:16px">Sachez exactement qui vous doit quoi.</h2>
+    <div class="cta-row">
+      <a class="btn" href="mailto:info@solvo-office.ch?subject=Acc%C3%A8s%20anticip%C3%A9%20%C3%A0%20Solvo">Demander un accès anticipé</a>
+    </div>
+    <p class="fineprint" style="margin-top:16px">Écrivez-nous et nous vous répondrons. Sans carte. Accès à votre compte en lecture seule.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>© 2026 Solvo. Solvo lit les données bancaires avec votre consentement et ne détient jamais de fonds.</span>
+    <div class="foot-links">
+      <a href="#how">Comment ça marche</a>
+      <a href="#pricing">Prix</a>
+      <a href="#trust">Sécurité</a>
+      <a href="/privacy/fr/">Confidentialité</a>
+      <a href="/terms/fr/">Conditions</a>
+      <a href="mailto:info@solvo-office.ch">info@solvo-office.ch</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
